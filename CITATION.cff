@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use BW-SURVIVAL-PRISM or its verified 6-cohort survival OOF archives, please cite this work."
+title: "BW-SURVIVAL-PRISM: Multi-Family IPCW-IBS Simplex Stacking and Candes-Lei-Ren Conformal Lower Bounds Across Six Official Right-Censored Survival Benchmarks"
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai)"
+date-released: "2026-12-27"
+version: "1.0.0"
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-SURVIVAL-PRISM"

@@ -1,0 +1,66 @@
+{
+  "datasets": {
+    "support": {
+      "file": "support_train_test.h5",
+      "url": "https://raw.githubusercontent.com/jaredleekatzman/DeepSurv/master/experiments/data/support/support_train_test.h5",
+      "bytes": 574112,
+      "sha256": "e398f49930e4efc4ecd675a72ac547f0d1ae25ccf13f6a1024cded12ea88a83e",
+      "n_rows": 8873,
+      "n_events": 6036,
+      "censoring_rate": 0.319734,
+      "raw_feature_cols": 14
+    },
+    "metabric": {
+      "file": "metabric_IHC4_clinical_train_test.h5",
+      "url": "https://raw.githubusercontent.com/jaredleekatzman/DeepSurv/master/experiments/data/metabric/metabric_IHC4_clinical_train_test.h5",
+      "bytes": 90016,
+      "sha256": "e959131973c906c7e8b1e662c81160914768156a6da145a9bfed9b9ee8bf3e72",
+      "n_rows": 1904,
+      "n_events": 1103,
+      "censoring_rate": 0.420693,
+      "raw_feature_cols": 9
+    },
+    "gbsg": {
+      "file": "gbsg_cancer_train_test.h5",
+      "url": "https://raw.githubusercontent.com/jaredleekatzman/DeepSurv/master/experiments/data/gbsg/gbsg_cancer_train_test.h5",
+      "bytes": 86592,
+      "sha256": "bd455f4395322a8b23040c15cedbef00ad51a447d02c95f1f1d686a6b196484b",
+      "n_rows": 2232,
+      "n_events": 1267,
+      "censoring_rate": 0.432348,
+      "raw_feature_cols": 7
+    },
+    "flchain": {
+      "file": "flchain.csv",
+      "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/survival/flchain.csv",
+      "bytes": 336493,
+      "sha256": "a96bcc58addb4c127e5012c5974aec8c7daf66123ddb104f309a78f158daa563",
+      "n_rows": 7874,
+      "n_events": 2169,
+      "censoring_rate": 0.724536,
+      "raw_feature_cols": 9
+    },
+    "whas500": {
+      "file": "whas500.arff",
+      "url": "https://raw.githubusercontent.com/sebp/scikit-survival/master/sksurv/datasets/data/whas500.arff",
+      "bytes": 27772,
+      "sha256": "f64040c91398875137822eca306a927208df6896808cd9764af7065722fa53d6",
+      "n_rows": 500,
+      "n_events": 215,
+      "censoring_rate": 0.57,
+      "raw_feature_cols": 14
+    },
+    "nwtco": {
+      "file": "nwtco.csv",
+      "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/survival/nwtco.csv",
+      "bytes": 132705,
+      "sha256": "2484933ed730f05f73fbce6af476a205fb29fef1b7ad75cd966a1a835161fa7a",
+      "n_rows": 4028,
+      "n_events": 571,
+      "censoring_rate": 0.858242,
+      "raw_feature_cols": 7
+    }
+  },
+  "total_rows": 25411,
+  "total_events": 11361
+}
